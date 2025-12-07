@@ -1,0 +1,30 @@
+package_rename_config:
+  android:
+    app_name: "Authy"
+    package_name: "com.swirx.authy"
+
+  ios:
+    app_name: "Authy"
+    bundle_name: "com.swirx.authy"
+    package_name: "com.swirx.authy"
+
+  linux:
+    app_name: "Authy"
+    package_name: "com.swirx.authy"
+    exe_name: "Authy"
+
+  macos:
+    app_name: "Authy"
+    package_name: "com.swirx.authy"
+    # copyright_notice: # (String) The product copyright of the macos app
+
+  web:
+    app_name: "Authy"
+    short_app_name: "OTP Auth"
+    description: "Opensource OTP Authentication"
+
+  windows:
+    app_name: "Authy"
+    organization: "SwirX"
+    # copyright_notice: # (String) The legal copyright of the windows app
+    exe_name: "Authy"

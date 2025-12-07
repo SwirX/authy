@@ -1,0 +1,65 @@
+name: authy
+description: "a simple and modern authenticator app"
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # custom packages
+  otp_manager:
+    path: /home/swirx/dev/projects/flutter/packages/otp_manager
+    # git:
+      # url: https://github.com/SwirX/otp_manager.git
+      # ref: main
+  cupertino_icons: ^1.0.8
+  flutter_speed_dial: ^7.0.0
+  local_auth: ^2.3.0
+  protobuf: ^6.0.0
+  json_theme: ^11.0.0
+  file_picker: ^10.3.7
+  permission_handler: ^12.0.1
+  path_provider: ^2.1.4
+  flutter_launcher_icons: ^0.14.4
+  package_rename: ^1.7.1
+  icons_plus: ^5.0.0
+  shelf: ^1.4.1
+  shelf_static: ^1.1.2
+  qr_flutter: ^4.1.0
+  intl: ^0.20.2
+  base32: ^2.1.3
+  http: ^1.2.2
+  mobile_scanner: ^7.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: any
+  flutter_gen_runner: any
+
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    # Add assets from the images directory to the application.
+    - assets/themes/blue_dark.json
+    - assets/themes/blue_light.json
+    - assets/themes/green_dark.json
+    - assets/themes/green_light.json
+    - assets/themes/monochrome_dark.json
+    - assets/themes/monochrome_light.json
+    - assets/themes/purple_dark.json
+    - assets/themes/purple_light.json
+    - assets/themes/red_dark.json
+    - assets/themes/red_light.json
+    - assets/themes/yellow_light.json

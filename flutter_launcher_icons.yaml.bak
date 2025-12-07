@@ -1,0 +1,28 @@
+# flutter pub run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: "assets/icons/icon.png"
+
+  android: "launcher_icon"
+  image_path_android: "assets/icons/icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "assets/icons/background.png"
+  adaptive_icon_foreground: "assets/icons/foreground.png"
+
+  # ios: true
+  # image_path_ios: "assets/icons/icon.png"
+  # remove_alpha_channel_ios: true
+
+  web:
+    generate: true
+    image_path: "assets/icons/icon.png"
+    background_color: "#303873"
+    theme_color: "#3c52c9"
+
+  windows:
+    generate: true
+    image_path: "assets/icons/icon.png"
+    icon_size: 256
+
+  # macos:
+  #   generate: true
+  #   image_path: "assets/icons/icon.png"
